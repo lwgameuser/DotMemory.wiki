@@ -1,6 +1,6 @@
-这是一款记忆训练游戏，屏幕中会在方格内随机闪烁几个圆点数，你必须依次点击它们出现的位置和顺序才算成功。越到后面需要记忆的点数越多，看看你能闯到多少分！！！
+This is a memory training game, the screen will be randomly blink a few dot number in the box, you must click where they appear in order and the order in order to be successful.More to the more points to remember back, and see how many points you can go to!!!!!!
 
-联系我们：s3oxeo@163.com
+Contact us: s3oxeo@163.com
 
 !http://i2.tiimg.com/653695/21dbb74e4f1e96e1.png!
 !http://i2.tiimg.com/653695/01fe1dd448003676.png!
